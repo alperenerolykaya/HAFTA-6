@@ -1,0 +1,14 @@
+SELECT        COUNT(first_name) AS Expr1
+FROM            sales.customers
+WHERE        (first_name = 'Charolette')
+
+SELECT SUM(quanlity) AS Exper1
+FROM production.stock
+
+
+
+
+
+
+   
+     ALPEREN EROL YALÇINKAYA
